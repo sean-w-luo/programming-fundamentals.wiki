@@ -17,13 +17,14 @@ https://blog.csdn.net/maiya_yayaya/article/details/132208892
 ![image](https://github.com/user-attachments/assets/7f11a266-81cb-4cd5-a1c7-681c4c819e9f)
 
 ## 常用设置：
-切换设置自带黑色“Dark”主题：Window –> Preferences –> General –>Appearance –> Theme。直接换到“Dark”主题就行。
-选择所需修改的颜色项：在"Colors and Fonts"界面中，可以看到各种各样的颜色设置选项，包括编辑器、控制台、注释等。
+**设置主题色**：切换设置自带黑色“Dark”主题：Window –> Preferences –> General –>Appearance –> Theme。直接换到“Dark”主题就行。<br>
+
+**更改字体和背景色**：选择所需修改的颜色项：在"Colors and Fonts"界面中，可以看到各种各样的颜色设置选项，包括编辑器、控制台、注释等。
 如果我们想要修改编辑器（Text editor）的背景颜色，可以展开"Basic"选项，然后选择"Text Editors"。在右侧的面板中，你可以找到"Background color"选项
-设置代码字体和大小：Window –> Preferences –> General –> Appearance –> Colors and Fonts，在“Colors and Fonts”中选择“Basic”–>”Text Font”，然后根据个人需要进行设置
+设置代码字体和大小：Window –> Preferences –> General –> Appearance –> Colors and Fonts，在“Colors and Fonts”中选择“Basic”–>”Text Font”，然后根据个人需要进行设置，参考链接：
 https://cloud.tencent.com/developer/article/1795242
 
-**右键点击代码编辑区域，选择 Source > Format。 对齐代码**
+**对齐代码：右键点击代码编辑区域，选择 Source > Format**
 
 
 # eclips 如何与github链接
@@ -41,7 +42,7 @@ https://blog.csdn.net/wu631464569/article/details/52038204
 优点:更安全，因为它使用公钥加密。**一旦设置好 SSH 密钥，以后就不需要输入用户名和密码了。**
 缺点:设置稍微复杂一些，因为需要生成并配置 SSH 密钥。
 
-**[rejected - non-fast-forward] 表示你的本地仓库和远程仓库的历史不匹配，无法进行简单的快速前进（fast-forward）合并**
+**[rejected - non-fast-forward] 表示你的本地仓库和远程仓库的历史不匹配，无法进行简单的快速前进（fast-forward）合并**，可以选择右下角push and commit 边上的force；
 
 # 语法
 **Project（命名小写，Java程序的最上级）>package（命名小写）>class（首字母大写：HelloWorld, Person）>method；**
