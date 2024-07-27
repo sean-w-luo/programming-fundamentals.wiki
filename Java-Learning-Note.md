@@ -24,6 +24,9 @@ https://blog.csdn.net/maiya_yayaya/article/details/132208892
 https://cloud.tencent.com/developer/article/1795242
 
 # eclips 如何与github链接
+使用SSH code 和eclips关联：
+eclipse中使用github之public key的生成和设置
+https://blog.csdn.net/wu631464569/article/details/52038204
 * HTTPS:
 优点:更容易设置，因为它只需要用户名和密码（或个人访问令牌）。
 不需要额外的配置，如 SSH 密钥。
