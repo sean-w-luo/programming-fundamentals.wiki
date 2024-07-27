@@ -25,6 +25,7 @@ https://cloud.tencent.com/developer/article/1795242
 
 # eclips 如何与github链接
 使用SSH code 和eclips关联：
+https://cloud.tencent.com/developer/article/1455729
 eclipse中使用github之public key的生成和设置
 https://blog.csdn.net/wu631464569/article/details/52038204
 * HTTPS:
