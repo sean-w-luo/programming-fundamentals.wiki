@@ -26,8 +26,10 @@ https://cloud.tencent.com/developer/article/1795242
 # eclips 如何与github链接
 使用SSH code 和eclips关联：
 https://cloud.tencent.com/developer/article/1455729
+
 eclipse中使用github之public key的生成和设置
 https://blog.csdn.net/wu631464569/article/details/52038204
+
 * HTTPS:
 优点:更容易设置，因为它只需要用户名和密码（或个人访问令牌）。
 不需要额外的配置，如 SSH 密钥。
@@ -35,4 +37,6 @@ https://blog.csdn.net/wu631464569/article/details/52038204
 * SSH:
 优点:更安全，因为它使用公钥加密。**一旦设置好 SSH 密钥，以后就不需要输入用户名和密码了。**
 缺点:设置稍微复杂一些，因为需要生成并配置 SSH 密钥。
+
+**[rejected - non-fast-forward] 表示你的本地仓库和远程仓库的历史不匹配，无法进行简单的快速前进（fast-forward）合并**
 
