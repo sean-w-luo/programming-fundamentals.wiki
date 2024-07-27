@@ -23,6 +23,9 @@ https://blog.csdn.net/maiya_yayaya/article/details/132208892
 设置代码字体和大小：Window –> Preferences –> General –> Appearance –> Colors and Fonts，在“Colors and Fonts”中选择“Basic”–>”Text Font”，然后根据个人需要进行设置
 https://cloud.tencent.com/developer/article/1795242
 
+**右键点击代码编辑区域，选择 Source > Format。 对齐代码**
+
+
 # eclips 如何与github链接
 使用SSH code 和eclips关联：
 https://cloud.tencent.com/developer/article/1455729
@@ -40,26 +43,30 @@ https://blog.csdn.net/wu631464569/article/details/52038204
 
 **[rejected - non-fast-forward] 表示你的本地仓库和远程仓库的历史不匹配，无法进行简单的快速前进（fast-forward）合并**
 
-# 语法：
-Project（命名小写，Java程序的最上级）>package（命名小写）>class（首字母大写：HelloWorld, Person）>method
-如何注释：/*中间是注释掉的内容*/
+# 语法
+**Project（命名小写，Java程序的最上级）>package（命名小写）>class（首字母大写：HelloWorld, Person）>method；**
+
+**如何注释：/*中间是注释掉的内容*/**
 
 **main方法是Java程序的入口点：**
 其标准定义是public static void main(String[] args)程序用于从这里开始执行，没有这个无法运行
 一个java项目的初始框架:
-**public class World {**
-**public static void main(String[] args) { **
-**//your code here**
-		**}**
-	**}**
+> public class World {<br>
+> public static void main(String[] args) { <br>
+> //your code here}<br>
+> 	}<br>	    
+> 	
 
-**import java.util.*;**
+
+**import java.util.*;**<br>
 Java的实用工具类库java.util包。在这个包中，Java提供了一些实用的方法和数据结构。本章介绍Java的实用工具类库java.util包。在这个包中，Java提供了一些实用的方法和数据结构。例如，Java提供日期(Data)类、日历(Calendar)类来产生和获取日期及时间，提供随机数(Random)类产生各种类型的随机数，还提供了堆栈(Stack)、向量(Vector) 、位集合(Bitset)以及哈希表(Hashtable)等类来表示相应的数据结构
 
 **Scanner类方式输入数字：**
-  Scanner scanner = new Scanner(System.in);
-	      System.out.print("Enter a int : ");
-	      int a=scanner.nextInt();
+> Scanner scanner = new Scanner(System.in);<br>
+> System.out.print("Enter a int : ");<br>
+> int a=scanner.nextInt();<br>
+
+
 
 
 
