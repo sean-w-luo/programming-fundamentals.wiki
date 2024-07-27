@@ -27,12 +27,12 @@ https://cloud.tencent.com/developer/article/1795242
 **对齐代码：右键点击代码编辑区域，选择 Source > Format**
 
 
-# eclips 如何与github链接
+# Eclipse 如何与github链接
+
+🌟🌟Eclipse中使用github之public key的生成和设置
+https://blog.csdn.net/wu631464569/article/details/52038204<br>
 使用SSH code 和eclips关联：
 https://cloud.tencent.com/developer/article/1455729
-
-eclipse中使用github之public key的生成和设置
-https://blog.csdn.net/wu631464569/article/details/52038204
 
 * HTTPS:
 优点:更容易设置，因为它只需要用户名和密码（或个人访问令牌）。
@@ -45,9 +45,7 @@ https://blog.csdn.net/wu631464569/article/details/52038204
 **[rejected - non-fast-forward] 表示你的本地仓库和远程仓库的历史不匹配，无法进行简单的快速前进（fast-forward）合并**，可以选择右下角push and commit 边上的force；
 
 # 语法
-**Project（命名小写，Java程序的最上级）>package（命名小写）>class（首字母大写：HelloWorld, Person）>method；**
-
-**如何注释：/*中间是注释掉的内容*/**
+**Project（命名小写，Java程序的最上级）>package（命名小写）>class（首字母大写：HelloWorld, Person）>method；**<br>
 
 **main方法是Java程序的入口点：**
 其标准定义是public static void main(String[] args)程序用于从这里开始执行，没有这个无法运行
@@ -57,7 +55,6 @@ https://blog.csdn.net/wu631464569/article/details/52038204
 > //your code here}<br>
 > 	}<br>	    
 > 	
-
 
 **import java.util.*;**<br>
 Java的实用工具类库java.util包。在这个包中，Java提供了一些实用的方法和数据结构。本章介绍Java的实用工具类库java.util包。在这个包中，Java提供了一些实用的方法和数据结构。例如，Java提供日期(Data)类、日历(Calendar)类来产生和获取日期及时间，提供随机数(Random)类产生各种类型的随机数，还提供了堆栈(Stack)、向量(Vector) 、位集合(Bitset)以及哈希表(Hashtable)等类来表示相应的数据结构
